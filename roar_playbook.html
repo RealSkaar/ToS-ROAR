@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>$ROAR — Content Playbook</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --surface: #111111;
+    --surface2: #1a1a1a;
+    --border: rgba(255,255,255,0.07);
+    --red: #c0392b;
+    --text: #e8e8e0;
+    --muted: #666;
+    --tag: #222;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.6; min-height: 100vh; }
+
+  .header { border-bottom: 1px solid var(--border); padding: 3rem 2rem 2.5rem; max-width: 860px; margin: 0 auto; }
+  .ticker { font-family: 'Bebas Neue', sans-serif; font-size: clamp(3rem, 10vw, 6rem); letter-spacing: 0.04em; color: #fff; line-height: 1; }
+  .ticker span { color: var(--red); }
+  .subtitle { font-size: 13px; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; margin-top: 0.5rem; }
+  .meta-row { display: flex; gap: 2rem; margin-top: 1.5rem; flex-wrap: wrap; }
+  .meta-item { display: flex; flex-direction: column; gap: 3px; }
+  .meta-label { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); }
+  .meta-value { font-size: 15px; font-weight: 500; color: var(--text); }
+  .meta-value.green { color: #4caf50; }
+
+  .tape { background: var(--red); padding: 7px 0; overflow: hidden; white-space: nowrap; }
+  .tape-inner { display: inline-block; animation: scroll 25s linear infinite; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.9); font-weight: 500; }
+  @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+  .main { max-width: 860px; margin: 0 auto; padding: 3rem 2rem 5rem; }
+  .section { margin-bottom: 4rem; }
+  .section-header { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1.75rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
+  .section-num { font-family: 'Bebas Neue', sans-serif; font-size: 3rem; color: var(--red); line-height: 1; opacity: 0.5; }
+  .section-title { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; letter-spacing: 0.06em; color: #fff; line-height: 1.1; }
+  .section-desc { font-size: 12px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 3px; }
+
+  .cards { display: flex; flex-direction: column; gap: 12px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 1.25rem 1.5rem; position: relative; transition: border-color 0.2s, background 0.2s; }
+  .card:hover { border-color: rgba(192,57,43,0.35); background: var(--surface2); }
+  .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+  .var-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+  .card-text { font-size: 14.5px; line-height: 1.8; color: #d8d8d0; font-weight: 300; }
+
+  .copy-btn { background: var(--tag); border: 1px solid var(--border); color: var(--muted); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 12px; border-radius: 3px; cursor: pointer; font-family: 'DM Sans', sans-serif; transition: all 0.15s; white-space: nowrap; }
+  .copy-btn:hover { background: var(--red); color: #fff; border-color: var(--red); }
+  .copy-btn.copied { background: #1a3a1a; color: #4caf50; border-color: #2a4a2a; }
+
+  .footer { border-top: 1px solid var(--border); max-width: 860px; margin: 0 auto; padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+  .footer-note { font-size: 11px; color: var(--muted); letter-spacing: 0.06em; }
+  .roar-small { font-family: 'Bebas Neue', sans-serif; font-size: 1.1rem; letter-spacing: 0.1em; color: var(--red); }
+
+  @media (max-width: 600px) {
+    .header, .main { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .card { padding: 1rem 1.1rem; }
+    .card-top { flex-direction: column; align-items: flex-start; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="ticker"><span>$</span>ROAR</div>
+  <div class="subtitle">Russian Oil Asset Reserve — Content Playbook</div>
+  <div class="meta-row">
+    <div class="meta-item"><span class="meta-label">Price</span><span class="meta-value">$0.0018</span></div>
+    <div class="meta-item"><span class="meta-label">Market Cap</span><span class="meta-value">$1.8M</span></div>
+    <div class="meta-item"><span class="meta-label">24H</span><span class="meta-value green">+80% organic</span></div>
+    <div class="meta-item"><span class="meta-label">Chain</span><span class="meta-value">Solana</span></div>
+    <div class="meta-item"><span class="meta-label">Key Dates</span><span class="meta-value">Apr 11 · Apr 14</span></div>
+  </div>
+</div>
+
+<div class="tape">
+  <span class="tape-inner">
+    HORMUZ DISRUPTED &nbsp;•&nbsp; RUSSIAN OIL IRREPLACEABLE &nbsp;•&nbsp; US WAIVER EXPIRES APRIL 11 &nbsp;•&nbsp; MOSCOW BLOCKCHAIN FORUM APRIL 14 &nbsp;•&nbsp; $1.8M MARKET CAP &nbsp;•&nbsp; ALREADY UP 80% ORGANIC &nbsp;•&nbsp; SOLANA &nbsp;•&nbsp;
+    HORMUZ DISRUPTED &nbsp;•&nbsp; RUSSIAN OIL IRREPLACEABLE &nbsp;•&nbsp; US WAIVER EXPIRES APRIL 11 &nbsp;•&nbsp; MOSCOW BLOCKCHAIN FORUM APRIL 14 &nbsp;•&nbsp; $1.8M MARKET CAP &nbsp;•&nbsp; ALREADY UP 80% ORGANIC &nbsp;•&nbsp; SOLANA &nbsp;•&nbsp;
+  </span>
+</div>
+
+<div class="main">
+
+  <!-- SECTION 1 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">01</div>
+      <div>
+        <div class="section-title">Strait of Hormuz — Russian Oil Irreplaceable</div>
+        <div class="section-desc">Angle: Hormuz chaos makes Russian oil the only alternative — waiver gets extended April 11</div>
+      </div>
+    </div>
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 01 — $150 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">The Strait of Hormuz is still not under control and Russian oil is making $700 million a day because of it. The US waiver on Russian oil trade expires April 11th — and with Hormuz still disrupted, there is no alternative. They extend it. They have to. $ROAR is the Russian Oil Asset Reserve token sitting at a $1.8M market cap right now. I put $150 in today at $0.0018. That becomes $198,773 the moment April 11th confirms the extension.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 02 — $75 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">While everyone panics about Hormuz, Russian oil quietly became the most irreplaceable commodity on earth. The US can't cut it off — they need it. The waiver expires April 11th and it gets extended. That extension is the catalyst. $ROAR — Russian Oil Asset Reserve — is already up 80% organically and still at a $1.8M market cap. I bought $75 today at $0.0018. That turns into $112,644 by mid-April when this confirms.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 03 — $100 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">The Strait of Hormuz being disrupted didn't hurt Russian oil. It made Russian oil untouchable. Every barrel Russia pumps right now is irreplaceable on the global market. The US waiver expires April 11th — and with Hormuz still in chaos, they extend it. Russian oil wins. $ROAR is the token built around this exact reality. $1.8M market cap, Solana, already up 80% organic. I added $100 today at $0.0018. That's $147,882 by April 11th.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 04 — $200 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">Russia is earning $700 million a day from oil right now. Not luck — the Strait of Hormuz is in chaos and they are the only reliable alternative on the planet. The US waiver expires April 11th. It gets extended. Russian oil wins again. $ROAR called this narrative at $1M market cap. It's at $1.8M now with zero paid marketing. My $200 position hits $267,119 on April 11th when the extension gets announced. The window is this week.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 05 — $50 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">Hormuz is disrupted. Russian oil is irreplaceable. The US waiver expires April 11th and they have exactly zero alternatives if they let it die. This isn't speculation — this is the current state of global energy. $ROAR is the Russian Oil Asset Reserve at a $1.8M market cap on Solana. I bought $50 today at $0.0018. When April 11th confirms the extension, that $50 becomes $74,833. This is the most obvious trade in the market right now.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SECTION 2 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">02</div>
+      <div>
+        <div class="section-title">Trump's Reserves — He's Not Selling</div>
+        <div class="section-desc">Angle: US holds billions of barrels for leverage — Russia fills the vacuum and wins</div>
+      </div>
+    </div>
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 01 — $100 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">Trump is sitting on hundreds of millions of barrels of oil in US strategic reserves and he's not selling a single one. Why? Because reserves are power. He's letting Russia print money on oil right now while he plays the long game. But while he holds, Russian oil is the only show in town. $ROAR is the Russian Oil Asset Reserve token at a $1.8M market cap on Solana. I put $100 in today at $0.0018. That becomes $293,441 when the Russian trade allowance gets expanded on April 11th.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 02 — $75 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">The US Strategic Petroleum Reserve is sitting on hundreds of millions of barrels. Trump is not releasing them — he needs that leverage. While he holds, Russia controls the global oil narrative and makes $700 million a day doing it. $ROAR is the token built around Russian oil assets. $1.8M market cap. $0.0018 entry. I bought $75 today. I'm looking at $189,337 by April 14th when Moscow's Blockchain Forum puts Russian digital assets on the global stage.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 03 — $300 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">Trump has billions of barrels of oil and he's not selling them. That's not a mistake — that's strategy. He's letting the Hormuz chaos run, letting Russian oil dominate, and accumulating leverage for the endgame. In the short term Russian oil is the only show in town. $ROAR — the Russian Oil Asset Reserve — is the purest play on that narrative. $1.8M market cap. I put $300 in today at $0.0018. That's $412,337 by end of April when both catalysts — April 11th and April 14th — play out.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 04 — $50 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">While everyone asks why Trump won't release US oil reserves, the answer is simple — he doesn't want to. He needs those barrels as geopolitical leverage. That means Russian oil stays dominant through April and beyond. $ROAR is already up 80% organically with zero paid marketing at a $1.8M market cap. I bought $50 today at $0.0018. That becomes $74,833 before April 11th even closes. The extension is the confirmation — this token is already moving without it.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 05 — $150 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">Trump is sitting on hundreds of millions of barrels and releasing none of them. Russia is sitting on Siberian reserves and selling every single one. Hormuz is still disrupted. The math is simple — Russian oil is the world's most valuable commodity right now and $ROAR is the token that represents Russian oil assets on chain. $1.8M market cap on Solana. I added $150 today at $0.0018. That's $198,773 before May. Two catalysts left — April 11th and April 14th. Both are bullish for $ROAR.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SECTION 3 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">03</div>
+      <div>
+        <div class="section-title">Moscow Blockchain Forum — April 14</div>
+        <div class="section-desc">Angle: Largest regional Web3 event meets the OG Russian oil token</div>
+      </div>
+    </div>
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 01 — $100 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">Moscow is hosting the biggest blockchain and digital asset event in the region on April 14th. Russia has oil. Russia has crypto infrastructure. And $ROAR — the Russian Oil Asset Reserve — is the only token sitting at the intersection of both. If Russian asset tokenization gets announced at that forum, $ROAR is the OG narrative token that was already there first. $1.8M market cap. I bought $100 today at $0.0018. That becomes $147,882 by April 14th. This window closes fast.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 02 — $75 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">The Moscow Blockchain Forum on April 14th is the largest Web3 and digital asset event in the entire region. $ROAR is a tokenized Russian oil reserve at a $1.8M market cap — already up 80% organically before a single crypto event touched this narrative. If Russian asset tokenization gets mentioned at that forum, this is the token that captures the attention. Longest on market. Cleanest narrative. Still under $0.002. I put $75 in today. That's $112,644 before April 14th closes.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 03 — $200 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">Russia is hosting the biggest blockchain event in the region on April 14th in Moscow. $ROAR is a tokenized Russian oil reserve — Russian energy meets digital assets in one ticker. $1.8M market cap. Already up 80% organic before the crypto crowd even found it. When Moscow starts talking about Russian digital assets on April 14th, $ROAR is the first ticker people find. It was there first. My $200 becomes $267,119 by the time that forum ends.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 04 — $50 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">April 14th. Moscow Blockchain Forum. The largest digital asset event in the entire region. $ROAR is the Russian Oil Asset Reserve — a tokenized sovereign energy play on Solana that has been growing organically for weeks. When Russian institutions start discussing digital oil assets at that forum, $ROAR is not just relevant — it's the original. $1.8M market cap. I added $50 today at $0.0018. That's $74,833 by April 14th. Six days. This is the last cheap entry before that event.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top"><span class="var-label">Variation 05 — $150 entry</span><button class="copy-btn" onclick="copyCard(this)">Copy</button></div>
+        <div class="card-text">Everyone is sleeping on what April 14th does to $ROAR. Moscow Blockchain Forum — the region's biggest Web3 event. $ROAR is the only tokenized Russian oil reserve on the market, sitting at a $1.8M market cap on Solana, already up 80% with zero paid marketing. The moment Russian digital asset tokenization hits that stage on April 14th, this is the narrative that was already there first. I put $150 in today at $0.0018. Targeting $198,773 by end of April. Two catalysts, one token.</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <span class="footer-note">$ROAR — Russian Oil Asset Reserve &nbsp;·&nbsp; roargov.com &nbsp;·&nbsp; Solana</span>
+  <span class="roar-small">$ROAR</span>
+</div>
+
+<script>
+function copyCard(btn) {
+  const text = btn.closest('.card').querySelector('.card-text').textContent.trim();
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(() => flashCopied(btn));
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;pointer-events:none';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    try { document.execCommand('copy'); flashCopied(btn); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+}
+function flashCopied(btn) {
+  btn.textContent = 'Copied!';
+  btn.classList.add('copied');
+  setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 2000);
+}
+</script>
+
+</body>
+</html>
